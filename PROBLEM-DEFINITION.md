@@ -56,7 +56,30 @@
 
 ***
 ### 1.2  Prioritize the identified design objectives
+
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC).
+
+|Objectives    | Cost efficient |  Automatic | Compact in size | Cleans efficiently | Attractive | Score|
+|--------------|----------------|------------|-----------------|--------------------|------------|------|
+|Cost efficient| ****| 0| 1| 0| 0| 1|
+|Automatic| 1| ****| 0| 0| 1| 2|
+|Compact in size| 1| 1| ****| 0| 1| 3|
+|Cleans efficiently|  1| 1| 1| ****| 1| 4|
+|Attractive| 1| 0| 0| 0| ****|1|
+
+***
+
+### Rank the objectives in order of decreasing value of importance and the list is:
+
+
+1. Cleans efficiently
+2. Compact in size 
+3.  Automatic
+4. Cost efficient
+5. Attractive
+
+***
+
 
 
 
