@@ -1,15 +1,21 @@
 # NEED STATEMENT
+
 As a part of sustainable development initiative ,Government of India is very keen on building                     
    a machine which will be used for cleaning the beaches.
-## INTRODUCTION:
+## INTRODUCTION
+
 Beach cleaning bot is the machine that is used to clean the beach, sea shores, coastal sand area, etc. The main principal behind the machine is filtering. The motto behind this machine is keep the beach area clean, and not to make ocean/sea water nasty.   It collects waste like paper, plastic items, some small particles like leaves, barks, sea shells etc. But it has got some limits; it cannot collect wastes like corpse and items bigger than the machine.
 The purpose of this project is the development of a service robot that will be used for cleaning outdoor environments, more precisely coastal places like the beaches. One of the key elements in the development of this project was the design of a manipulator intended to grasp the solid waste and place it in a disposal bin.
-## Benefits:
-      automatic cleaner
-      flexibility
-      automatic trash collection
-      speed reliability.
+
+## Benefits
+
+     1.  automatic cleaner
+     2. flexibility
+     3. automatic trash collection
+     4. speed reliability
+
  ## source for information:
+
       1. [https://youtu.be/LSnSlX1l0M0](https://youtu.be/LSnSlX1l0M0) 
   This is the project where we can use the steps for design the beach cleaning bot using the hexapods like spider legs,robotic arm by using the power supply of battery,dc motor,remote controller,wires.
 
@@ -20,11 +26,14 @@ The purpose of this project is the development of a service robot that will be u
    Here the cleaning of beach is in the unique way which progress on conveyor belt.Gathers the  small wastes like leaves etc through the filtering the sand.it detects the wastes through the sensors.
         
    ## Existing solutions:
-       The existing solutions to the problem are:
+
+       The existing solutions to the problem are
+
    ###  Chain mechanism:
+
     
 ![](http://www.dronyx.com/wp-content/uploads/2016/03/xbot-con-rastrello21.png) 
-                     Fig.1
+                                          Fig.1
      
 Chain drives consist of an endless series of chain links that mesh with toothed sprockets. Chain sprockets are locked to the shafts of the driver and driven machinery. Chain drives represent a form of flexible gearing. The chain acts like an endless gear rack, while the sprockets are similar to pinion gears.
 
@@ -33,9 +42,9 @@ Chain drives provide a positive form of power transmission. The links of the cha
 ### Wheel mechanism:
 
 ![](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle.jpg)
-                       Fig.2
+                                               Fig.2
 
-. The simple concept of force transformation gives shape to this machine where two segments i.e. a wheel is attached to a smaller axle and their rotations create the force. The rotation is possible due to the bearing or hinge that gives support to the axle. The force applied on one side is amplified by this machine. If at a huge wheels periphery a small force is applied, the axle can lift larger loads.
+The simple concept of force transformation gives shape to this machine where two segments i.e. a wheel is attached to a smaller axle and their rotations create the force. The rotation is possible due to the bearing or hinge that gives support to the axle. The force applied on one side is amplified by this machine. If at a huge wheels periphery a small force is applied, the axle can lift larger loads.
 A wheel and axle mechanism can also be viewed as a type of lever. The initial force application is on a tangent on the wheel’s perimeter and the load is managed by the axle with the hinges acting as the fulcrum. If a ratio is computed of the distance of loads from the fulcrum it would give us the mechanical advantage of a wheel and axle. The friction encountered in a moving car is countered by this mechanism.
 
 ### Hexapod mechanism:
