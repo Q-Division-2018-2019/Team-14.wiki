@@ -7,7 +7,7 @@ As a part of sustainable development initiative ,Government of India is very kee
 Beach cleaning bot is the machine that is used to clean the beach, sea shores, coastal sand area, etc. The main principal behind the machine is filtering. The motto behind this machine is keep the beach area clean, and not to make ocean/sea water nasty.   It collects waste like paper, plastic items, some small particles like leaves, barks, sea shells etc. But it has got some limits; it cannot collect wastes like corpse and items bigger than the machine.
 The purpose of this project is the development of a service robot that will be used for cleaning outdoor environments, more precisely coastal places like the beaches. One of the key elements in the development of this project was the design of a manipulator intended to grasp the solid waste and place it in a disposal bin.
 
-## Benefits
+## Benefits:
 
      1.  automatic cleaner
      2. flexibility
@@ -89,7 +89,7 @@ The used materials and components are:
 The robot arm was manufactured using acrylic and the gripper was maded recycling the original pincer of the robot toy. A steel counterbalance was added to the arm in order to make easier for the servomotor the up-down movements.
 
                    
- ## Components & their working principles:-
+ ## COMPONENTS AND THEIR WORKING PRINCIPLES:-
 
 * Dc motor
 * Arduino
@@ -100,19 +100,25 @@ The robot arm was manufactured using acrylic and the gripper was maded recycling
 * 360 rotation
 * Micro-speaker
 
-### working principle
+## WORKING PRINCIPLES:
 
-DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
+**DC MOTOR**: 
+Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
 
-Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
+**ARDUINO**: 
+The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
 
-Solar cell: When light reaches the p-n junction, the light photons can quickly enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
+**SOLAR CELL**:
+ When light reaches the p-n junction, the light photons can quickly enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
 
-Wifi adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
+**WIFI-ADAPTER**: 
+Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
 
-Servo motor: A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
+**SERVO METER**: 
+A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
 
-Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
+**BATTERY**:
+ A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
 
 |Sl. No.|	Components/Parts used|	Mechanisms/Working principal identified|	Links|
 |-------|----------------------------|-----------------------------------------|-------------|
@@ -123,9 +129,9 @@ Battery: A battery is a device, which consists of various voltaic cells. Each vo
 |5|Circuit Board(Electronic)|The working principle of the circuit board is: the base plate insulating material is separated from the conductive copper foil surface layer.|https://www.instructables.com/id/Arduino-Bluetooth-Controlled-Tank/|
 |6|180 rotation micro servo's|Servo motor is controlled by PWM (Pulse with Modulation) which is provided by the control wires.|
 
-## In large scale manufacturing process
+## **In large scale manufacturing process**
 
-### There are some solutions for huge problem
+### There are some solutions:
 
 The country’s first domestically-built beach-cleaning robot has been developed to join humans in the task of keeping Thailand’s scenic beaches clean and pollution-free.
 PTT Exploration and Production Public Company Limited (PTTEP) last Friday unveiled the robot as part of the company's collaboration with Prince of Songkla University’s Faculty of Engineering under the “PTTEP Love Sea Love Beach” project.
@@ -150,7 +156,7 @@ http://www.hbarber.com/Cleaners/Beach_Cleaning_Equipment.html
 |Sl. no.|	Component|	Price|
 |-------|----------------|-----------|
 |1.|dc motor|400|
-|2.|arduino mego|900|
+|2.|arduino mega|900|
 |3.|battery|250|
 |4.|led assorted color|140|
 |5.|driver ULN2003|75|
