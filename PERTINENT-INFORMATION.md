@@ -16,13 +16,20 @@ The purpose of this project is the development of a service robot that will be u
 
  ## source for information:
 
-      1. [https://youtu.be/LSnSlX1l0M0](https://youtu.be/LSnSlX1l0M0) 
+      1. Retrieved from:
+
+   https://youtu.be/LSnSlX1l0M0
+
   This is the project where we can use the steps for design the beach cleaning bot using the hexapods like spider legs,robotic arm by using the power supply of battery,dc motor,remote controller,wires.
 
-      2. [ https://www.youtube.com/watch?v=tiD65VBrrRM&feature=youtu.be]( https://www.youtube.com/watch?v=tiD65VBrrRM&feature=youtu.be) 
+      2.retrieved from:
+
+ [ https://www.youtube.com/watch?v=tiD65VBrrRM&feature=youtu.be]( https://www.youtube.com/watch?v=tiD65VBrrRM&feature=youtu.be) 
    This is the project where wheel mechanism is used,it collects the wastes by the chain. it can collect the large size bottles,cans etc.Using power supply it can run.Dc motor,remote controller,wires are used.
 
-      3. [https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be](https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be) 
+      3.retrieved from:
+
+ [https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be](https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be) 
    Here the cleaning of beach is in the unique way which progress on conveyor belt.Gathers the  small wastes like leaves etc through the filtering the sand.it detects the wastes through the sensors.
         
    ## Existing solutions:
@@ -50,7 +57,7 @@ A wheel and axle mechanism can also be viewed as a type of lever. The initial fo
 ### Hexapod mechanism:
    
 ![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/l/y/lynxmotion-mini-hex-hexapod-kit-mh2u_1.jpg)
-           Fig.3
+                                             Fig.3
 
 Hexapod designs vary in leg arrangement. Insect-inspired robots are typically laterally symmetric, such as the RiSE robot at Carnegie Mellon.[1] A radially symmetric hexapod is ATHLETE (All-Terrain Hex-Legged Extra-Terrestrial Explorer) 
 Typically, individual legs range from two to six degrees of freedom. Hexapod feet are typically pointed, but can also be tipped with adhesive material to help climb walls or wheels so the robot can drive quickly when the ground is flat.
@@ -65,6 +72,22 @@ Most often, hexapods are controlled by gaits, which allow the robot to move forw
 Gaits for hexapods are often stable, even in slightly rocky and uneven terrain.
 Motion may also be nongaited, which means the sequence of leg motions is not fixed, but rather chosen by the computer in response to the sensed environment. This may be most helpful in very rocky terrain, but existing techniques for motion planning are computationally expensive.
 
+The used materials and components are:
+
+- commercial robot toy
+
+- acrylic and steel
+
+- Microcontroller (PIC16F877A)
+
+- CMUcam3
+
+- Contact switches
+
+- Servomotors (11.67 kg-cm, and 3.02 kg-cm)
+
+The robot arm was manufactured using acrylic and the gripper was maded recycling the original pincer of the robot toy. A steel counterbalance was added to the arm in order to make easier for the servomotor the up-down movements.
 
                    
-       
+ ## Components & their working principles:-
+
