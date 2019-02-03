@@ -4,11 +4,11 @@
 2. Sanskruti BK-1750
 3. Rakesh khaded-1719
 4. Prathamesh Gadad-1773
+
 ### **Clients And Users:** 
 1. Mr. Vinay Talageri
 
-**As a part of sustainable development initiative, there is a need to keep our environment clean and sustainable .this machine will be used to clean the beaches.**
-
+ As a part of sustainable development initiative, there is a need to keep our environment clean and sustainable .this machine will be used to clean the beaches. 
 ***
 
 
@@ -30,6 +30,34 @@
 |14.|Will there be a storage area in the bot to store the wastes?|Yes there can be a storage area to store the wastes.|F|
 |15.|Can the bot be made to work using a remote?|Yes the bot can be made remote controlled. |F|
 |16.|How should one come to know when the storage is full?|Yes indications can be used to determine whether the storage area in the bot is full.|F|
+## The information obtained through basic survey and customer interaction and arrive at requirements:
+
+***
+
+|SR.NO|         OBSERVATION AND LIT SURVEY         |               REQUIREMENTS                            |
+|-----|--------------------------------------------|-------------------------------------------------------|
+| 1.| Based on the cost of the competing products in the market| Cost in making the bot must lie within Rs 5000.|
+|2.|  	       Based on the life of the bot |   It must be able to work and remain efficient for a long time which depends on the quality of the products used and the maintenance|
+|3.|  Based on the weight so that it can be efficiently used |approximately below  4kgs should be weight to make it portable and compatible.|
+|4.| Based on the size of the bot| The bot must be compact in size so that it is  portable|
+|5.| Based on the features of the bot| The bot must be attractive to look and should have  a unique design and architecture and functions|
+
+***
+
+## 1.1 Identify client’s objectives 
+### Step 1: Prepare a list of Design Objectives:
+|SR NO| OBJECTIVES          |
+|-----|--------------------------|
+| 1.|  Cost efficient |
+| 2.| Automatic|
+|3.| Compact in Size|
+|4.| Cleans efficiently|
+|5.| Attractive|
+
+***
+### 1.2  Prioritize the identified design objectives
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC).
+
 
 
 
