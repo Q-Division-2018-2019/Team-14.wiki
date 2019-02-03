@@ -29,8 +29,9 @@ The purpose of this project is the development of a service robot that will be u
 
       3.retrieved from:
 
- [https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be](https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be) 
-   Here the cleaning of beach is in the unique way which progress on conveyor belt.Gathers the  small wastes like leaves etc through the filtering the sand.it detects the wastes through the sensors.
+ [https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be](https://www.youtube.com/watch?v=GVwzfjrJuXk&feature=youtu.be)
+
+ Here the cleaning of beach is in the unique way which progress on conveyor belt.Gathers the  small wastes like leaves etc through the filtering the sand.it detects the wastes through the sensors.
         
    ## Existing solutions:
 
