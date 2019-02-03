@@ -20,7 +20,7 @@ As a part of sustainable development initiative, there is a need to keep our env
 |4.| how must be the appearance of the bot? |It must be attractive.|O|
 |5.| How much should the bot cost?| It must be cost efficient| O|
 |6.|  How much can it cost for building this bot?|It may cost approximately Rs. 5000/- |C|
-|7.| How much of area can it occur within 2 minutes?|It can approximately cover 1x1 square metre of area in 2 minutes.|
+|7.| How much of area can it occur within 2 minutes?|It can approximately cover 1x1 square metre of area in 2 minutes.|C|
 
 
 
