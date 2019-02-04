@@ -60,9 +60,9 @@ A wheel and axle mechanism can also be viewed as a type of lever. The initial fo
 ![](https://www.robotshop.com/media/catalog/product/cache/image/380x380/9df78eab33525d08d6e5fb8d27136e95/l/y/lynxmotion-mini-hex-hexapod-kit-mh2u_1.jpg)
                                              Fig.3
 
-Hexapod designs vary in leg arrangement. Insect-inspired robots are typically laterally symmetric, such as the RiSE robot at Carnegie Mellon.[1] A radially symmetric hexapod is ATHLETE (All-Terrain Hex-Legged Extra-Terrestrial Explorer) 
+Hexa pod designs vary in leg arrangement. Insect-inspired robots are typically laterally symmetric, such as the Rise robot at Carnegie Mellon.[1] A radially symmetric hexapod is ATHLETE (All-Terrain Hex-Legged Extra-Terrestrial Explorer) 
 Typically, individual legs range from two to six degrees of freedom. Hexapod feet are typically pointed, but can also be tipped with adhesive material to help climb walls or wheels so the robot can drive quickly when the ground is flat.
-Most often, hexapods are controlled by gaits, which allow the robot to move forward, turn, and perhaps side-step. Some of the most common gaits are as follows:
+Most often, hexa pods are controlled by gaits, which allow the robot to move forward, turn, and perhaps side-step. Some of the most common gaits are as follows:
 
 	Alternating tripod: 3 legs on the ground at a time.
 
@@ -70,8 +70,8 @@ Most often, hexapods are controlled by gaits, which allow the robot to move forw
 
 	Crawl: move just one leg at a time.
 
-Gaits for hexapods are often stable, even in slightly rocky and uneven terrain.
-Motion may also be nongaited, which means the sequence of leg motions is not fixed, but rather chosen by the computer in response to the sensed environment. This may be most helpful in very rocky terrain, but existing techniques for motion planning are computationally expensive.
+Gaits for hexa pods are often stable, even in slightly rocky and uneven terrain.
+Motion may also be non gaited, which means the sequence of leg motions is not fixed, but rather chosen by the computer in response to the sensed environment. This may be most helpful in very rocky terrain, but existing techniques for motion planning are computationally expensive.
 
 The used materials and components are:
 
@@ -79,7 +79,7 @@ The used materials and components are:
 
 - acrylic and steel
 
-- Microcontroller (PIC16F877A)
+- Micro controller (PIC16F877A)
 
 - CMUcam3
 
@@ -115,7 +115,7 @@ The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 dig
 **WIFI-ADAPTER**: 
 Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
 
-**SERVO METER**: 
+**SERVO MOTOR**: 
 A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
 
 **BATTERY**:
@@ -138,7 +138,7 @@ The country’s first domestically-built beach-cleaning robot has been developed
 PTT Exploration and Production Public Company Limited (PTTEP) last Friday unveiled the robot as part of the company's collaboration with Prince of Songkla University’s Faculty of Engineering under the “PTTEP Love Sea Love Beach” project.
 According a demonstration at Songkhla’s Samila Beach, the key advantages of the beach cleaning robot, which has been under development since last year, are:
 + Its ability to effectively scoop up and quickly separate rubbish from sand through a vibrating sieve;
-+ Its small size, which enables collection of garbage around trees, wich is usually for tractor-pulled beach cleaners; and
++ Its small size, which enables collection of garbage around trees, which is usually for tractor-pulled beach cleaners; and
 + Its use of a rechargeable battery.
 
 The robot has become a focus for many students in the after school robotics course.
