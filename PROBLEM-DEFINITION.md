@@ -20,7 +20,7 @@
 |4.| how must be the appearance of the bot? |It must be attractive.|O|
 |5.| How much should the bot cost?| It must be cost efficient| O|
 |6.|  How much can it cost for building this bot?|It may cost approximately Rs. 5000/- |C|
-|7.| How much of area can it occur within 2 minutes?|It can approximately cover 1x1 square meter of area in 2 minutes.|C|
+|7.| How much of area can it cover within 2 minutes?|It can approximately cover 1x1 square meter of area in 2 minutes.|C|
 |8.|What can be the approximate weight of the bot?|The approximate weight of the bot should be within 4 kg. | C|
 |9.|What is the size of the wastes the machine can collect?|The size of wastes that the machine can collect are smaller such as small plastic bottles and cans|C|
 |10.|How much of wastes can it carry?|It should be able to store 500 grams of waste|C|
