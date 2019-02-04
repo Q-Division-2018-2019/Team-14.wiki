@@ -35,7 +35,7 @@
 
 |SR.NO|         OBSERVATION AND LIT SURVEY         |               REQUIREMENTS                            |
 |-----|--------------------------------------------|-------------------------------------------------------|
-| 1.| Based on the cost of the competing products in the market| Cost in making the bot must lie within Rs 5000.|
+| 1.| Based on the cost of the competing products in the market| Cost in making the bot must lie within Rs 4000-6000.|
 |2.|  	       Based on the life of the bot |   It must be able to work and remain efficient for a long time which depends on the quality of the products used and the maintenance|
 |3.|  Based on the weight so that it can be efficiently used |approximately below  4kgs should be weight to make it portable and compatible.|
 |4.| Based on the size of the bot| The bot must be compact in size so that it is  portable|
@@ -47,7 +47,7 @@
 ### Step 1: Prepare a list of Design Objectives:
 |SR NO| OBJECTIVES          |
 |-----|--------------------------|
-| 1.| clean efficiently |
+| 1.| cleans efficiently |
 | 2.| Automatic|
 |3.| Compact in Size|
 |4.| works in dry area|
@@ -96,7 +96,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ### _Problem definition version 1.2:_
 
 ***
-**To design an automatic  beach cleaning bot which is compact in size and hence helps to clean the beach off smaller wastes such as small sized plastic bottles and cans .The bot must be able to work in a dry areas of the beach and is also attractive to look. The bot must be designed such that the weight of the bot is within 4 kgs and the area covered by the bot to clean is 2x2 ft in one minute  and there is as well as a storage area which can  be installed but for collection of wastes of small empty bottles and cans whose weight is less than 50 grams in total.**
+**To design an automatic ,compact in size, attractive to look beach cleaning bot and  cleans in dry areas of the beach. The bot must be designed such that the weight of the bot is within 4 kgs and the area covered by the bot to clean is 2x2 ft in one minute  and there is as well as a storage area which can  be installed but for collection of wastes of small empty bottles and cans whose weight is less than 50 grams in total.The total cost  for the construction of the bot must lie between Rs4000-6000.**
 ***
 ### 1.3 Establish Functions:
 
@@ -111,7 +111,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ***
 
 
-**To design an automatic  beach cleaning bot which is compact in size and hence helps to clean the beach off smaller wastes such as small sized plastic bottles and cans .The bot must be able to work in a dry areas of the beach and is also attractive to look. The bot must be designed such that the weight of the bot is within 4 kgs and the area covered by the bot to clean is 2x2 ft in one minute  and there is as well as a storage area which can  be installed but for collection of wastes of small empty bottles and cans whose weight is less than 50 grams in total.The functions of the bot may include there is a storage area to store the empty small sized plastic bottles and cans and there is indication by the bot when the wastes are detected ,when the storage area is full and also to detect the hurdles on the beach and the bot can be opearted both automatically and by using a remote. **
+**To design an automatic ,compact in size, attractive to look beach cleaning bot and  cleans in dry areas of the beach. The bot must be designed such that the weight of the bot is within 4 kgs and the area covered by the bot to clean is 2x2 ft in one minute  and there is as well as a storage area which can  be installed but for collection of wastes of small empty bottles and cans whose weight is less than 50 grams in total.The total cost  for the construction of the bot must lie between Rs4000-6000.The functions of the bot may include there is a storage area to store the empty small sized plastic bottles and cans and there is indication by the bot when the wastes are detected ,when the storage area is full and also to detect the hurdles on the beach and the bot can be opearted both automatically and by using a remote. **
 
 ***
 
