@@ -24,7 +24,7 @@
 |8.|What can be the approximate weight of the bot?|The approximate weight of the bot should be within 4 kg. | C|
 |9.|What is the size of the wastes the machine can collect?|The size of wastes that the machine can collect are smaller such as small plastic bottles and cans|C|
 |10.|How much of wastes can it carry?|It should be able to store 500 grams of waste|C|
-|11.|What are the dimensions of the machine? |       Length=2feet,breadth=2feet,height=1feet.|C|                                                                          
+|11.|What are the dimensions of the machine? |       Length=1feet,breadth=1feet,height=0.5feet.|C|                                                                          
 |12.|What should be the power source?|Battery|F|
 |13.|Will there be an indication when the waste is detected?| Yes we can use a LED light or a buzzer to indicate when the waste is detected .|F|
 |14.|Will there be a storage area in the bot to store the wastes?|Yes there can be a storage area to store the wastes.|F|
