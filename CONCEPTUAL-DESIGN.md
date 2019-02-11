@@ -45,6 +45,22 @@ To design an automatic, compact in size, attractive to look beach cleaning bot a
 The glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 
 
+![](https://user-images.githubusercontent.com/46928965/52580681-dce78d00-2e4e-11e9-8254-511b802ea2a4.png))
+
+
+## MORPHOLOGICAL CHART:
+Complete the morphological chart by exploring the other alternative means of achieving the functions:
+
+
+|FUNCTION     | MEAN 1   |  MEAN 2  |  MEAN 3  |  MEAN 4   |
+|-------------|----------|----------|----------|-----------|
+| COLLECTION|             |         |           |           |
+| SEPARATION|             |          |           |           |
+| PUSHING AND DISPENSING|       |        |         |       |
+| DETECTION/INDICATION|          |        |        |        |
+
+
+
 
 
 
