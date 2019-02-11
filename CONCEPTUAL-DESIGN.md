@@ -57,7 +57,7 @@ Complete the morphological chart by exploring the other alternative means of ach
 | COLLECTION|      Joe       |         |      jaws     |           |
 | SEPARATION|    filter         |          |        sieves    |           |
 | PUSHING AND DISPENSING|  gravity     |     conveyor   |         |       |
-| DETECTION/INDICATION|    LED      |        |    different sensors    |        |
+| DETECTION/INDICATION|    LED's     |        IR sensors|    different sensors    |        |
 
 
 
