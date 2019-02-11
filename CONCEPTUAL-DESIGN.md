@@ -36,3 +36,7 @@ To design an automatic, compact in size, attractive to look beach cleaning bot a
 | OFF signal|                |
 
 
+### FUNCTION TREE:
+
+
+
