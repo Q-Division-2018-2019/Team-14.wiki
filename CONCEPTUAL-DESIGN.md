@@ -30,15 +30,19 @@ To design an automatic, compact in size, attractive to look beach cleaning bot a
 |----------|-------------------|
 | ON signal| indication of hurdles|
 |          | collection of wastes|
-|          | filteration of the wastes|
+|          | filtration of the wastes|
 |          | storing of the wastes|
 |          | indication of storage is full|
 | OFF signal|                |
 
 
-### FUNCTION TREE:
+## FUNCTION TREE:
 
+![](https://user-images.githubusercontent.com/46928965/52580260-ffc57180-2e4d-11e9-885f-1fe1f2671673.png)
 
+## GLASS BOX:
+
+The glass box representation of the system in terms of functional blocks (requirements in the system with respect to user actions)
 
 
 
