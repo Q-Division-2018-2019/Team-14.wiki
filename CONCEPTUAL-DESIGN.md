@@ -61,8 +61,11 @@ Complete the morphological chart by exploring the other alternative means of ach
 
 
 ### **DESIGN CONCEPT 1:**
+![](https://user-images.githubusercontent.com/46928965/52641820-c0575d80-2eff-11e9-8882-cf709794152e.jpg)
 
+***
 
+### **DESIGN CONCEPT 2:**
 
 
 
