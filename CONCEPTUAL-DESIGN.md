@@ -60,6 +60,9 @@ Complete the morphological chart by exploring the other alternative means of ach
 | DETECTION/INDICATION|    LED's     |        IR sensors| U.V sensors    |   active & passive sensor     |
 
 
+### **DESIGN CONCEPT 1:**
+
+
 
 
 
