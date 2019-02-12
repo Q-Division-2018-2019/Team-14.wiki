@@ -56,7 +56,7 @@ Complete the morphological chart by exploring the other alternative means of ach
 |-------------|----------|----------|----------|-----------|
 | COLLECTION|      Joe       |    blades     |      jaws     |     robotic arm      |
 | SEPARATION|    filter         |  gravity        |        sieves    |           |
-| PUSHING AND DISPENSING|  gravity     |     conveyor   |         |       |
+| PUSHING AND DISPENSING|  gravity     |     conveyor   |  rocker slider       |    sliding   |
 | DETECTION/INDICATION|    LED's     |        IR sensors| U.V sensors    |   active & passive sensor     |
 
 
