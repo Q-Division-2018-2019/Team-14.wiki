@@ -54,10 +54,10 @@ Complete the morphological chart by exploring the other alternative means of ach
 
 |FUNCTION     | MEAN 1   |  MEAN 2  |  MEAN 3  |  MEAN 4   |
 |-------------|----------|----------|----------|-----------|
-| COLLECTION|      Joe       |         |      jaws     |           |
-| SEPARATION|    filter         |          |        sieves    |           |
+| COLLECTION|      Joe       |    blades     |      jaws     |     robotic arm      |
+| SEPARATION|    filter         |  gravity        |        sieves    |           |
 | PUSHING AND DISPENSING|  gravity     |     conveyor   |         |       |
-| DETECTION/INDICATION|    LED's     |        IR sensors|    different sensors    |        |
+| DETECTION/INDICATION|    LED's     |        IR sensors| U.V sensors    |   active & passive sensor     |
 
 
 
