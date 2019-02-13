@@ -38,7 +38,7 @@ To design an automatic, compact in size, attractive to look beach cleaning bot a
 
 ## FUNCTION TREE:
 
-![](https://user-images.githubusercontent.com/46928965/52580260-ffc57180-2e4d-11e9-885f-1fe1f2671673.png)
+![](https://user-images.githubusercontent.com/46928965/52691791-fa6c4200-2f87-11e9-8fb1-35fc96831f95.png)
 
 ## GLASS BOX:
 
@@ -57,7 +57,7 @@ Complete the morphological chart by exploring the other alternative means of ach
 | COLLECTION|      tooth points      |    shovel     |      jaws     |     robotic arm      |
 | SEPARATION|    filter         |  gravity        |        sieves    |           |
 | PUSHING AND DISPENSING|  gravity     |     conveyor   |  rocker slider       |    sliding   |
-| DETECTION/INDICATION|    LED's     |        IR sensors| U.V sensors    |   active & passive sensor     |
+|INDICATION|    LED's     |        IR sensors| U.V sensors    |   active & passive sensor     |
 
 
 ### **DESIGN CONCEPT 1:**
@@ -86,7 +86,7 @@ Complete the morphological chart by exploring the other alternative means of ach
 
 ### **DESIGN CONCEPT 4:**
 
-![](https://user-images.githubusercontent.com/46928965/52653678-7af25a80-2f16-11e9-9425-ce73e1900f36.jpg)
+
 
 
 
