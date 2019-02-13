@@ -54,7 +54,7 @@ Complete the morphological chart by exploring the other alternative means of ach
 
 |FUNCTION     | MEAN 1   |  MEAN 2  |  MEAN 3  |  MEAN 4   |
 |-------------|----------|----------|----------|-----------|
-| COLLECTION|      tooth points      |    blades     |      jaws     |     robotic arm      |
+| COLLECTION|      tooth points      |    shovel     |      jaws     |     robotic arm      |
 | SEPARATION|    filter         |  gravity        |        sieves    |           |
 | PUSHING AND DISPENSING|  gravity     |     conveyor   |  rocker slider       |    sliding   |
 | DETECTION/INDICATION|    LED's     |        IR sensors| U.V sensors    |   active & passive sensor     |
