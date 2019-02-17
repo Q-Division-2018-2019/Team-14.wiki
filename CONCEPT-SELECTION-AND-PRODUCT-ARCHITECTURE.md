@@ -54,27 +54,9 @@
 ## **SELECTED DESIGN CONCEPT:**
 
 
+***
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://user-images.githubusercontent.com/46928965/52653561-27800c80-2f16-11e9-8de4-a2706f0579e9.jpg)
 
 
 
