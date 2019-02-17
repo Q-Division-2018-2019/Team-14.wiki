@@ -105,3 +105,63 @@
 ![](https://user-images.githubusercontent.com/46928965/52910288-5520d900-32bb-11e9-9172-b8bcb05d6d56.png)
 
 ***
+## **SYSTEM INTERACTION TABLE:**
+### **SUB-SYSTEM-1**
+|TYPE OF INTERACTION| SUB SYSTEM 2 | SUB SYSTEM 3 | SUB SYSTEM 4|
+|-------------------|--------------|--------------|-------------|
+| Energy interaction|        0       |       0      |      0       |
+| Data interaction|       0         |      0       |    0         |
+|Material interaction|        1      |     0       |    0        |
+|Spatial interaction|      0       |      1        |    0         |
+
+**Explanation:**
+There is material interaction between subsystem 1 and subsystem 2, as the waste collected at collection point has to be separated from sand and to pass sand from collection point to separation space is required hence there is spatial interaction.
+
+***
+
+### SUB -SYSTEM- 2:
+
+|TYPE OF INTERACTION| SUB SYSTEM 1 | SUB SYSTEM 3 | SUB SYSTEM 4|
+|-------------------|--------------|--------------|-------------|
+| Energy interaction|         0      |     0        |     0        |
+| Data interaction|        0         |    0         |        1     |
+|Material interaction|     0         |    0         |    0          |
+|spatial interaction|       0        |     1        |    0         |
+
+ Explanation: 
+As the waste is to be passed from subsystem 2 to subsystem 3, a spatial interaction is needed between separation and storage area. 
+
+***
+
+### SUB-SYSTEM 3:
+
+|TYPE OF INTERACTION| SUB SYSTEM 1 | SUB SYSTEM 2 | SUB SYSTEM 4|
+|-------------------|--------------|--------------|-------------|
+| Energy interaction|         0      |       0      |        0     |
+| Data interaction|           0      |       0      |      1       |
+|Material interaction|       0       |      0       |       0      |
+| spatial interaction|         0     |      0       |       0      |
+
+**Explanation:**
+When the storage area is filled the sensor will detect it and it indicates the user to collect waste. Hence there is a data interaction between subsystem 3 and subsystem 4.
+
+
+***
+
+### SUB-SYSTEM 4:
+
+|TYPE OF INTERACTION| SUB SYSTEM 1 | SUB SYSTEM 2 | SUB SYSTEM 3|
+|-------------------|--------------|--------------|-------------|
+| Energy interaction|      0         |      0       |       0      |
+| Data interaction|         0       |      0       |    0         |
+|Material interaction|      0        |      0       |     0        |
+|Spatial interaction|       0        |      0       |     0        |
+
+**Explanation:**
+No interactions present
+
+
+
+
+
+
