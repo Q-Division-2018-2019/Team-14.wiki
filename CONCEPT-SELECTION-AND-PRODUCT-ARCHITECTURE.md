@@ -102,4 +102,6 @@
 
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY:
+![](https://user-images.githubusercontent.com/46928965/52910288-5520d900-32bb-11e9-9172-b8bcb05d6d56.png)
 
+***
