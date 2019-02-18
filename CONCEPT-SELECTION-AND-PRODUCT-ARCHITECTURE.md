@@ -96,7 +96,7 @@
 | Energy interaction|        0       |       0      |      0       |
 | Data interaction|       0         |      0       |    0         |
 |Material interaction|        1      |     0       |    0        |
-|Spatial interaction|      0       |      1        |    0         |
+|Spatial interaction|      1       |      0        |    0         |
 
 **Explanation:**
 There is material interaction between subsystem 1 and subsystem 2, as the waste collected at collection point has to be separated from sand and to pass sand from collection point to separation space is required hence there is spatial interaction.
