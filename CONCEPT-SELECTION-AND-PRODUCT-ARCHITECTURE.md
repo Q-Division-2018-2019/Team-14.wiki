@@ -86,7 +86,7 @@
 
 ***
 ## FUNCTIONAL TREE V/S COMPONENT HIERARCHY:
-![](https://user-images.githubusercontent.com/46928965/52916458-a9e94180-3305-11e9-9284-f1928331d524.png)
+![](https://user-images.githubusercontent.com/46928965/53883828-2ab37780-4040-11e9-8994-022420170714.png)
 
 ***
 ## **SYSTEM INTERACTION TABLE:**
