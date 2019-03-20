@@ -12,3 +12,4 @@
 # circuit diagrams:
 ## sub system 1-conveyor belt
 ![](https://user-images.githubusercontent.com/46916680/54657357-2763c580-4aef-11e9-8a7f-8ab0fa188acf.png)
+## sub system 2 - indication
