@@ -25,3 +25,5 @@
 ![](https://user-images.githubusercontent.com/46948934/54658376-22087a00-4af3-11e9-9595-56f36fa4a2e9.png)
 
 ## final system=bleach cleaning bot:
+![](https://user-images.githubusercontent.com/46948934/54658843-6c8af600-4af5-11e9-8fa4-d6401730c06d.png)
+
