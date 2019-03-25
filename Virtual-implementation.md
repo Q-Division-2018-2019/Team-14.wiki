@@ -32,4 +32,10 @@
 
 ## BILL OF MATERIALS
 
+|SL NO.|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION
+ PROCESS IF NEEDED|
+|------|----------------------------------------------------|----------------------|-----------------|---------------------------------|
+|1.|storage compartment|aluminum composite panel,acrylic sheet|tough,medium weight,high strength(38.5*6.5)inches and(12.5*7.5)inches for base.|1|cutting,bending,joining|
+|2.|IR sensor|-|to detect weather the storage bin is full or not.|1|-|
+|3.| 
 
