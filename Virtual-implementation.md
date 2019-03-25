@@ -30,3 +30,6 @@
 ## final system=bleach cleaning bot:
 ![](https://user-images.githubusercontent.com/46948934/54895618-68404d80-4ee6-11e9-9a89-17c4e533b567.png)
 
+## BILL OF MATERIALS
+
+
