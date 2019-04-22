@@ -3,7 +3,7 @@
 ![](https://user-images.githubusercontent.com/46948934/54658470-8e837900-4af3-11e9-8832-b37468f65592.png)
 
 # FLOW CHART:
-## sub system 1 and 2:
+## sub system 1:
 ![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
 
 # CIRCUIT DIAGRAM:
@@ -29,7 +29,7 @@
 ![](https://user-images.githubusercontent.com/46948934/56491620-cc1a5e00-6506-11e9-8253-03a4c1f184ac.png)
 
 # FLOW CHART:
-## sub system 1 and 2:
+## sub system 2:
 ![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
 
 # CIRCUIT DIAGRAM:
