@@ -1,34 +1,14 @@
-# Flow charts:
-## sub system 1 and 2:
-![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
-
-***
-## sub system 3:
-![](https://user-images.githubusercontent.com/46916680/54656565-2b421880-4aec-11e9-8536-bd4d4487ddde.png)
-
-## final system flow chart:
-![](https://user-images.githubusercontent.com/46916680/54656817-26ca2f80-4aed-11e9-8622-b671ed5445f1.png)
-
-# circuit diagrams:
-## sub system 1-conveyor belt
-![](https://user-images.githubusercontent.com/46916680/54657357-2763c580-4aef-11e9-8a7f-8ab0fa188acf.png)
-## sub system 2 - indication
-![](https://user-images.githubusercontent.com/46916680/54657563-f59f2e80-4aef-11e9-9f0d-c5660d10dbf0.png)
-![](https://user-images.githubusercontent.com/46916680/54657746-b02f3100-4af0-11e9-8b54-77bcf9c4c80c.png)
-## final system:
-![](https://user-images.githubusercontent.com/46916680/54657987-7874b900-4af1-11e9-9917-8b4d457c66b8.png)
 # AUTODESK DESIGNS:
 ## sub system 1:
 ![](https://user-images.githubusercontent.com/46948934/54658470-8e837900-4af3-11e9-8832-b37468f65592.png)
 
-## sub system 2:
-![](https://user-images.githubusercontent.com/46948934/54658376-22087a00-4af3-11e9-9595-56f36fa4a2e9.png)
+# Flow charts:
+## sub system 1 and 2:
+![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
 
-## sub system 3:
-![](https://user-images.githubusercontent.com/46948934/54895564-1ac3e080-4ee6-11e9-8562-7407d78e1a25.png)
-
-## final system=bleach cleaning bot:
-![](https://user-images.githubusercontent.com/46948934/54895618-68404d80-4ee6-11e9-9a89-17c4e533b567.png)
+# circuit diagrams:
+## sub system 1-conveyor belt
+![](https://user-images.githubusercontent.com/46916680/54657357-2763c580-4aef-11e9-8a7f-8ab0fa188acf.png)
 
 ## BILL OF MATERIALS
 # Sub System 1: Storage and sliding
@@ -41,6 +21,32 @@
 |5.|	Sliding |	Acrylic sheet	|Smoothness, easy to slide, strong to hold loads(74X253X2) mm	|1|	Cutting and bending at 30 degree.|
 |6.|	Metal strip	|GI or SS. |	Due to its good strength, to hold sliding plate. And to connect to the storage wall. (7X1) inch|	2	|Cutting, bending to required angle, joining.|
 |7.|	Nuts and bolts|	SS, Steel or aluminium|	To join the sliding plate with metal strip and storage wall. (0.5 inch)	8|	-|
+
+# AUTODESK DESIGNS:
+## sub system 2:
+***
+## sub system 3:
+![](https://user-images.githubusercontent.com/46916680/54656565-2b421880-4aec-11e9-8536-bd4d4487ddde.png)
+
+## final system flow chart:
+![](https://user-images.githubusercontent.com/46916680/54656817-26ca2f80-4aed-11e9-8622-b671ed5445f1.png)
+
+
+## sub system 2 - indication
+![](https://user-images.githubusercontent.com/46916680/54657563-f59f2e80-4aef-11e9-9f0d-c5660d10dbf0.png)
+![](https://user-images.githubusercontent.com/46916680/54657746-b02f3100-4af0-11e9-8b54-77bcf9c4c80c.png)
+## final system:
+![](https://user-images.githubusercontent.com/46916680/54657987-7874b900-4af1-11e9-9917-8b4d457c66b8.png)
+
+## sub system 2:
+![](https://user-images.githubusercontent.com/46948934/54658376-22087a00-4af3-11e9-9595-56f36fa4a2e9.png)
+
+## sub system 3:
+![](https://user-images.githubusercontent.com/46948934/54895564-1ac3e080-4ee6-11e9-8562-7407d78e1a25.png)
+
+## final system=bleach cleaning bot:
+![](https://user-images.githubusercontent.com/46948934/54895618-68404d80-4ee6-11e9-9a89-17c4e533b567.png)
+
 
 # Sub System 2: collecting
 |SL NO.|PART NAME                     |MATERIAL WITH WHICH THE PART IS MADE UP OF                              |DESCRIPTION ABOUT PART                |QUANTITY REQUIRED                      |FABRICATION PROCESS IF NEEDED            |
