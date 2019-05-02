@@ -7,4 +7,26 @@ rexin material which is normally used in bike seat covers was used as the belt a
 ***
 
 ### INTERACTION-ASPECT DETAILS:
-This subsystem interacts with the subsystem three which is the storage where there is spatial interaction 
+This subsystem interacts with the subsystem three which is the storage where there is spatial interaction and there is also material interaction when the waste is collected and is carried to the storage which is the sub system 3.
+### PROGRAM:
+int ena=15;
+int in9=24;//conveyer
+int in10=26;
+void setup() {
+  // put your setup code here, to run once:
+  pinMode(ena5,OUTPUT);//conveyer
+ pinMode(in9,OUTPUT);
+  pinMode(in10,OUTPUT);
+
+}
+
+void loop() {
+  // put your main code here, to run repeatedly:
+ digitalWrite(ena5,HIGH);//conveyer
+  digitalWrite(in9,LOW);
+   digitalWrite(in10,HIGH);
+}
+
+***
+
+### SUB SYSTEM PHOTO:
