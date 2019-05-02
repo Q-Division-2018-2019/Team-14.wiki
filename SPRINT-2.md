@@ -6,7 +6,7 @@ Aluminium composite material was used to make the base or the chassie by use of 
 ***
 
 ### SYSTEM INTERACTION DETAILS:
-There is spatial interaction between the sub system 1 which is the conveyor system and sub system 3 which is the storage system.
+There is spatial interaction between the sub system 1 which is the conveyor system and sub system 2, and sub system 3.
 
 ### PROGRAM:
 
