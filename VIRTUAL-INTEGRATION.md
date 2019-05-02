@@ -8,7 +8,7 @@
 
 # CIRCUIT DIAGRAM:
 ## final system:
-![](https://user-images.githubusercontent.com/46916680/54657987-7874b900-4af1-11e9-9917-8b4d457c66b8.png)
+![](https://user-images.githubusercontent.com/46928965/57078855-b843d880-6d0c-11e9-8f86-efabd5d2a2cc.png)
 
 ## BILL OF MATERIALS
 
