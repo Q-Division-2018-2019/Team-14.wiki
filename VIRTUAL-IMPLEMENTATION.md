@@ -8,7 +8,7 @@
 
 # CIRCUIT DIAGRAM:
 ## sub system 1-conveyor belt
-![](https://user-images.githubusercontent.com/46916680/54657357-2763c580-4aef-11e9-8a7f-8ab0fa188acf.png)
+![](https://user-images.githubusercontent.com/46928965/57076894-48cbea00-6d08-11e9-8238-8d4a8dc664c3.png)
 
 ## BILL OF MATERIALS
 # Sub System 1: Storage and sliding
