@@ -27,10 +27,11 @@ pinMode(ena5,OUTPUT);//conveyer
 }
 
 void loop() {
-  // put your main code here, to run repeatedly:
+ 
  digitalWrite(ena5,HIGH);//conveyer
   digitalWrite(in9,LOW);
    digitalWrite(in10,HIGH);
+
 }
 
 ***
