@@ -38,8 +38,8 @@
 ![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
 
 # CIRCUIT DIAGRAM:
-## sub system 2 - indication
-![](https://user-images.githubusercontent.com/46916680/54657563-f59f2e80-4aef-11e9-9f0d-c5660d10dbf0.png)
+## sub system 2 - MOVEMENT
+![](https://user-images.githubusercontent.com/46928965/57077043-a95b2700-6d08-11e9-95a9-cfc3121a8d81.png)
 
 
 ***
