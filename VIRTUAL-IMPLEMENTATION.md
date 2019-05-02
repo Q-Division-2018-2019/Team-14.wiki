@@ -67,7 +67,7 @@
 
 # CIRCUIT DIAGRAM:
 ## sub system 3:
-![](https://user-images.githubusercontent.com/46916680/54656565-2b421880-4aec-11e9-8536-bd4d4487ddde.png)
+![](https://user-images.githubusercontent.com/46928965/57078238-7f573400-6d0b-11e9-8fa1-6af929a7688b.png)
 
 ## BILL OF MATERIALS
 # Sub System 3: STORAGE AND OBSTACLE DETECTION
