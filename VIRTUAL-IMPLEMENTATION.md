@@ -18,8 +18,8 @@
 |------|------------------------------|----------------------------------------------------------------------------------|--------------------------------------|---------------------------------------|-----------------------------------------|
 |8.|	DC motor	|-|	Used to run the conveyor belt.| 	1	|-|
 |9.|	Jaws 	|GS (Galvanized Steel sheet)	|Tough, light weight can hold heavy load(49X250X2)	|8-9|	Bending, joining|
-|10.|	Rod	|Steel, (curtain rod)	|Strong to hold heavy weight over conveyor belt. (1inch diameter)|	2|	Cutting| 
-|11.|	Rod holder|	Curtain rod holder	|As per available, to hold rod	|4|	-|
+|10.|	hollow pipe	| PVC	|Strong to hold heavy weight over conveyor belt and must be freely movable for the belt to move (1inch diameter)|	2|	Cutting,sanding| 
+|11.|	holder(endcap)|	plastic and PVC	|The holder should be made freely movable over the pipe	|3|	-|
 |12.|	Solid bush or cylinder|	Wooden or metal piece|	Inserted in rod and connected to DC motor, for rotation. (diameter = 1inch, height = 1inch) 	|1|	Chopping, piercing hole.|  
 |13.|	Metal strip|	GI or SS. |	Due to its good strength, to hold. To connect the rod holder at the bottom to the storage wall.  (5X1) inch	|2|	Cutting, piercing hole, joining.|
 |14.|	Nuts and bolts|	SS, Steel or aluminium|	To join rod holder with metal strip and storage wall. (0.5 inch)|	8|	-|
