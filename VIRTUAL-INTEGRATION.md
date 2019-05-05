@@ -12,6 +12,21 @@
 
 # BILL OF MATERIALS
 ## final BOM
+|SL NO.|PART NAME                     |MATERIAL WITH WHICH THE PART IS MADE UP OF                              |DESCRIPTION ABOUT PART                |QUANTITY REQUIRED                      |FABRICATION PROCESS IF NEEDED            |
+|------|------------------------------|----------------------------------------------------------------------------------|--------------------------------------|---------------------------------------|-----------------------------------------|
+|1.|	Storage compartment	|Aluminum composite panel, Acrylic sheet 	Tough, medium weigh, high strength(38.5X6.5) inches and (12.5X7.5) inches for base.|	1|	Cutting bending joining|
+|2.|	DC motor	|-|	Used to run the conveyor belt.(30rpm)|	1|	-|
+|3.|	Nuts and bolts |	SS, Steel or aluminium	|To join the base and storage walls, and the wooden top.|	20|	-|
+|4.| 	Pvc pipe|	pvc	|To hold the conveyor belt and to make free rotate(8 inch in length)	|2|	cutting, facing|
+|5.|	Conveyor belt|	Rexin |	For better grip and tough material 16.5”x8”|	1|	Cutting,joining|
+|6.|	End cap(holder)|	Pvc | 	To hold the pipe and allow to rotate|3|	Drilling|
+|7.|	Aluminium patti	| Aluminium 	|To join the ends of conveyor belt for stiffness of conveyor belt 16.5”|	2|	Drilling,cutting|
+|8.|	Base for conveyor belt|	Pvc sheet|	To prevent from slagging  while pulling 8”x10”|	1|	Cutting and joining|
+|9.|	Ultrasonic sensor|	-|	To detect the obstacles| 	1|	-|
+|10.|	Jaws |	GI  sheet|	Tough, light weight can hold heavy load(9x1cm)|	18|	Bending, joining|
+
+
+
 
 |1.|storage compartment|aluminum composite panel,acrylic sheet|Tough, medium weigh, high strength(38.5X6.5) inches and (12.5X7.5) inches for base.|1|cutting,bending,joining|
 |2.|ultrasonic sensor sensor	|-|	To detect the obstacles. | 	1|	-|
