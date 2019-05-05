@@ -4,7 +4,9 @@
 
 # FLOW CHART:
 ## sub system 1:
-![](https://user-images.githubusercontent.com/46948934/57190983-4d79e380-6f3e-11e9-88de-67a42c5f3584.png)
+![](https://user-images.githubusercontent.com/46948934/57192210-8c626600-6f4b-11e9-9e16-a77ed8cd4363.png)
+
+
 
 # CIRCUIT DIAGRAM:
 ## sub system 1-conveyor belt
@@ -65,9 +67,7 @@
 
 # FLOW CHART:
 ## sub system 3:storage
-![](https://user-images.githubusercontent.com/46948934/57191162-0f7dbf00-6f40-11e9-868a-9463b0710331.png)
-![)](https://user-images.githubusercontent.com/46948934/57191168-20c6cb80-6f40-11e9-987c-293fff013cbd.png)
-
+![](https://user-images.githubusercontent.com/46948934/57192205-853b5800-6f4b-11e9-8b8a-cfa4a10b2689.png)
 
 # CIRCUIT DIAGRAM:
 ## sub system 3:
