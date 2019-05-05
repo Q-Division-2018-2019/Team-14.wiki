@@ -50,3 +50,8 @@ void loop() {
 ***
 
 ### SUB SYSTEM PHOTO:
+
+![](https://user-images.githubusercontent.com/46928965/57189649-96c23700-6f2e-11e9-97f3-d64504bc0d07.png)
+                              
+
+                                      CONVEYOR BELT -SUBSYSTEM 1
