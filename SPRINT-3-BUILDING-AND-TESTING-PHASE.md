@@ -380,4 +380,7 @@ else if(data=='5')//stop
 ![](https://user-images.githubusercontent.com/46928965/57189982-d12dd300-6f32-11e9-8de9-17bedb8aa4ea.png)
 
 ***
-                                            STORAGE-SUBSYSTEM-3
+                                       STORAGE-SUBSYSTEM-3
+### FUNCTIONALITY TEST REPORT:
+The conveyor belt system was attached to the storage system and all the electronic components were placed above the storage and also ultrasonic sensor was attached to the storage system to detect the obstacles.The conveyor belt was able to collect and push it into the storage through gravity and the ultrasonic sensor was able to detect the obstacles which made the bot stop .This was tested and shown to the guide on 17 th of april 2019
+                                            
