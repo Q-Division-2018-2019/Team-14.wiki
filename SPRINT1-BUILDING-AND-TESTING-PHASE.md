@@ -54,4 +54,9 @@ void loop() {
 ![](https://user-images.githubusercontent.com/46928965/57189649-96c23700-6f2e-11e9-97f3-d64504bc0d07.png)
                               
 
-                                      CONVEYOR BELT -SUBSYSTEM 1
+                                      CONVEYOR BELT -SUBSYSTEM 
+
+## FUNCTIONALITY TEST REPORT :
+
+The first subsystem which is the conveyor belt was able to move in clockwise direction continuously without any jerk or stopping in between and the power was given using the adapter.The functioning was shown to the guide on March 31st,2019. 
+
