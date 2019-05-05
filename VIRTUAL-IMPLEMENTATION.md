@@ -4,7 +4,7 @@
 
 # FLOW CHART:
 ## sub system 1:
-![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
+![](https://user-images.githubusercontent.com/46948934/57190983-4d79e380-6f3e-11e9-88de-67a42c5f3584.png)
 
 # CIRCUIT DIAGRAM:
 ## sub system 1-conveyor belt
