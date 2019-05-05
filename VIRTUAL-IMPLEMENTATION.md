@@ -18,15 +18,16 @@
 # Sub System 1: CONVEYOR BELT:
 |SL NO.|PART NAME                     |MATERIAL WITH WHICH THE PART IS MADE UP OF                              |DESCRIPTION ABOUT PART                |QUANTITY REQUIRED                      |FABRICATION PROCESS IF NEEDED            |
 |------|------------------------------|----------------------------------------------------------------------------------|--------------------------------------|---------------------------------------|-----------------------------------------|
-|8.|	DC motor	|-|	Used to run the conveyor belt.| 	1	|-|
-|9.|	Jaws 	|GS (Galvanized Steel sheet)	|Tough, light weight can hold heavy load(49X250X2)	|8-9|	Bending, joining|
-|10.|	hollow pipe	| PVC	|Strong to hold heavy weight over conveyor belt and must be freely movable for the belt to move (1inch diameter)|	2|	Cutting,sanding| 
-|11.|	holder(endcap)|	plastic and PVC	|The holder should be made freely movable over the pipe	|3|	-|
-|12.|	Solid bush or cylinder|	Wooden or metal piece|	Inserted in rod and connected to DC motor, for rotation. (diameter = 1inch, height = 1inch) 	|1|	Chopping, piercing hole.|  
-|13.|	Metal strip|	GI or SS. |	Due to its good strength, to hold. To connect the rod holder at the bottom to the storage wall.  (5X1) inch	|2|	Cutting, piercing hole, joining.|
-|14.|	Nuts and bolts|	SS, Steel or aluminium|	To join rod holder with metal strip and storage wall. (0.5 inch)|	8|	-|
-|15.|	Conveyor Belt |	rexin-bike seat cover |	Thick enough, tough. Requirement of punching n number of holes.|	1|	Cutting| 
-|
+|1.|	Storage compartment	|Aluminum composite panel, Acrylic sheet 	Tough, medium weigh, high strength(38.5X6.5) inches and (12.5X7.5) inches for base.|	1|	Cutting bending joining|
+|2.|	DC motor	|-|	Used to run the conveyor belt.(30rpm)|	1|	-|
+|3.|	Nuts and bolts |	SS, Steel or aluminium	|To join the base and storage walls, and the wooden top.|	20|	-|
+|4.| 	Pvc pipe|	pvc	|To hold the conveyor belt and to make free rotate(8 inch in length)	|2|	cutting, facing|
+|5.|	Conveyor belt|	Rexin |	For better grip and tough material 16.5”x8”|	1|	Cutting,joining|
+|6.|	End cap(holder)|	Pvc | 	To hold the pipe and allow to rotate|3|	Drilling|
+|7.|	Aluminium patti	| Aluminium 	|To join the ends of conveyor belt for stiffness of conveyor belt 16.5”|	2|	Drilling,cutting|
+|8.|	Base for conveyor belt|	Pvc sheet|	To prevent from slagging  while pulling 8”x10”|	1|	Cutting and joining|
+|9.|	Ultrasonic sensor|	-|	To detect the obstacles| 	1|	-|
+|10.|	Jaws |	GI  sheet|	Tough, light weight can hold heavy load(9x1cm)|	18|	Bending, joining|
 
 
 
@@ -51,9 +52,11 @@
 # Sub System 2:MOVEMENT
 |SL NO.|PART NAME                     |MATERIAL WITH WHICH THE PART IS MADE UP OF                              |DESCRIPTION ABOUT PART                |QUANTITY REQUIRED                      |FABRICATION PROCESS IF NEEDED            |
 |------|------------------------------|----------------------------------------------------------------------------------|--------------------------------------|---------------------------------------|-----------------------------------------|
-|1.|	wheels  |	made up of rubber and wide surface|	For grip on sand and for easy movement|	4wheels 2belts(20inchX2inch)|-	|
-|2.|	DC Gear Motor|	-|	For the movement of wheels.|	4|-|	
-|3.|	Base|	aluminum composite material|	To hold motor, and the rods (12X7) inches.|	1|	Cutting|
+|1.|	Nuts and bolts|	SS, Steel or aluminium|	To join to dc motor and l-clamps	|20|	-|
+|2.|	wheels 	fiber |wheels|For grip on sand and for easy movement	|4wheels| 	Cutting and joining |
+|3.|	DC  Motor	|-	|For the movement of wheels|	4	|-|
+|4.|	l-clamp	|	Steel clamp|To hold motor, and the aluminium board|	4|	-|
+
 
 
 
