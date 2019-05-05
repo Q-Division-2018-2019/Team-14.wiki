@@ -34,7 +34,7 @@
 |18.|Compartment for electronic component|Plywood, or veneer, or acrylic sheet.|For non- conduction, and light weight as it will be at top. (280 sq. inches|	1	|cutting, piercing hole for wires.
 |19.|	Sliding |	Acrylic sheet	|Smoothness, easy to slide, strong to hold loads(74X253X2) mm	|1|	Cutting and bending at 30 degree.|
 |20.|	Metal strip	|GI or SS. |	Due to its good strength, to hold sliding plate. And to connect to the storage wall. (7X1) inch|	2	|Cutting, bending to required angle, joining.|
-|21.|	Nuts and bolts|	SS, Steel or aluminium|	To join the sliding plate with metal strip and storage wall. (0.5 inch)	8|	-|
+|21.|	Nuts and bolts|	SS, Steel or aluminium|	To join the sliding plate with metal strip and storage wall. (0.5 inch)	8|	32|
 
 
 
