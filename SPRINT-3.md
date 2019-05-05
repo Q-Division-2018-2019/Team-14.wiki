@@ -163,9 +163,7 @@ if(distance > 10)
 
         digitalWrite(in10,HIGH);
         }
-
-
- else if(data=='2')//backward
+else if(data=='2') //backward
 
    { 
       digitalWrite(ena1,HIGH);//left1
