@@ -35,7 +35,9 @@
 
 # FLOW CHART:
 ## sub system 2:
-![](https://user-images.githubusercontent.com/46916680/54656491-d30b1680-4aeb-11e9-822a-164218cf6635.png)
+![](https://user-images.githubusercontent.com/46948934/57191072-16f09880-6f3f-11e9-9643-8fd91aafac21.png)
+
+
 
 # CIRCUIT DIAGRAM:
 ## sub system 2 - MOVEMENT
