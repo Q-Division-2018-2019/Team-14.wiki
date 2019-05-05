@@ -22,3 +22,7 @@
 
 
 Henceforth,the beach cleaning bot constructed by us is a prototype model in which the mechanism of conveyor belt is used to collect the wastes from the sand with the help of jaws which have been embedded on the conveyor belt.A storage bin is present where the small wastes such as the dry leaves and small paper cups  are collected.The bot can move forward, backward , right and left with the help of the four large wheels with dc motors connected to them  which can easily run on a sandy surface without sinking.An ultrasonic sensor is used and henceforth when an obstacle such as a large stone is detected within a specified range of distance the bot cannot move forward but can move in other directions In.this way the wastes can be constantly collected and stored inside the storage bin and later emptied from the bin.
+
+
+## Future Scope:
+Modification can further be done to this prototype made by us and can be made to work fully automatically and then to collect larger waste which are found on the beach.Artifical intelligence can be made to use detect waste and collect it in proper manner.
