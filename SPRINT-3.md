@@ -374,3 +374,10 @@ else if(data=='5')//stop
         }     
 }
 ### SUB-SYSTEM PHOTO:
+
+***
+
+![](https://user-images.githubusercontent.com/46928965/57189982-d12dd300-6f32-11e9-8de9-17bedb8aa4ea.png)
+
+***
+                                            STORAGE-SUBSYSTEM-3
