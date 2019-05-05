@@ -113,3 +113,7 @@ void loop() {
 
 ***
                                       MOVEMENT-WHEELS-SUBSYSTEM 2
+
+### FUNCTIONALITY TEST REPORT:
+
+The bot could move forward,backward ,left,right ,stop and the movement of the conveyor belt in clockwise direction by controlling via the bluetooth module and application.The functioning was shown to the guide on 7 th of april 2019.
