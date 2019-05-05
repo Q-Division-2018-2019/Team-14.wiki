@@ -65,6 +65,8 @@
 
 # FLOW CHART:
 ## sub system 3:storage
+![](https://user-images.githubusercontent.com/46948934/57191162-0f7dbf00-6f40-11e9-868a-9463b0710331.png)
+![)](https://user-images.githubusercontent.com/46948934/57191168-20c6cb80-6f40-11e9-987c-293fff013cbd.png)
 
 
 # CIRCUIT DIAGRAM:
