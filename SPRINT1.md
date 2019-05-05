@@ -15,22 +15,35 @@ This subsystem interacts with the subsystem three which is the storage where the
 ***
 
 int ena=15;
+
 int in9=24;//conveyer
+
 int in10=26;
+
 void setup() {
+
   // put your setup code here, to run once:
+
   
 pinMode(ena5,OUTPUT);//conveyer
+
  pinMode(in9,OUTPUT);
+
   pinMode(in10,OUTPUT);
+
 
 }
 
 void loop() {
  
  digitalWrite(ena5,HIGH);//conveyer
+
   digitalWrite(in9,LOW);
+
+
    digitalWrite(in10,HIGH);
+
+
 
 }
 
