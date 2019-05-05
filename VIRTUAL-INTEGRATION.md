@@ -4,7 +4,7 @@
 
 # FLOW CHART:
 ## final system:
-![](https://user-images.githubusercontent.com/46916680/54656817-26ca2f80-4aed-11e9-8622-b671ed5445f1.png)
+![](https://user-images.githubusercontent.com/46948934/57192300-80c36f00-6f4c-11e9-8269-a833dadc0406.png)
 
 # CIRCUIT DIAGRAM:
 ## final system:
